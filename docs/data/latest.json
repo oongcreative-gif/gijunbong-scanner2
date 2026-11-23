@@ -1,6 +1,49 @@
 {
- "updated_at": "2026-11-20T20:58:15+09:00",
- "asof": "2026-11-20",
- "universe_size": 579,
- "signals": []
+ "updated_at": "2026-11-23T19:34:25+09:00",
+ "asof": "2026-11-23",
+ "universe_size": 625,
+ "signals": [
+  {
+   "signal_date": "2026-11-23",
+   "cross_date": "2026-03-24",
+   "window_end": "",
+   "day_no": 245,
+   "bar_no": 165,
+   "close": 6140.0,
+   "change_pct": 18.53,
+   "volume": 5018514,
+   "code": "460940",
+   "name": "피앤에스로보틱스",
+   "market": "KOSDAQ",
+   "chart": "charts/460940_2026-11-23.json"
+  },
+  {
+   "signal_date": "2026-11-23",
+   "cross_date": "2025-09-12",
+   "window_end": "",
+   "day_no": 438,
+   "bar_no": 290,
+   "close": 8610.0,
+   "change_pct": 10.24,
+   "volume": 4141316,
+   "code": "451250",
+   "name": "삐아",
+   "market": "KOSDAQ",
+   "chart": "charts/451250_2026-11-23.json"
+  },
+  {
+   "signal_date": "2026-11-23",
+   "cross_date": "2026-06-04",
+   "window_end": "",
+   "day_no": 173,
+   "bar_no": 117,
+   "close": 27550.0,
+   "change_pct": 9.11,
+   "volume": 713456,
+   "code": "372320",
+   "name": "큐로셀",
+   "market": "KOSDAQ",
+   "chart": "charts/372320_2026-11-23.json"
+  }
+ ]
 }
