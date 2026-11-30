@@ -1,5 +1,105 @@
 [
  {
+  "signal_date": "2026-11-30",
+  "cross_date": "2026-05-06",
+  "window_end": "",
+  "day_no": 209,
+  "bar_no": 141,
+  "close": 24150.0,
+  "change_pct": 29.63,
+  "volume": 1122425,
+  "code": "475400",
+  "name": "씨메스로보틱스",
+  "market": "KOSDAQ",
+  "chart": "charts/475400_2026-11-30.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "보통",
+    "idx_pct": 6.21
+   },
+   "KOSDAQ": {
+    "v": "보통",
+    "idx_pct": 3.89
+   }
+  }
+ },
+ {
+  "signal_date": "2026-11-30",
+  "cross_date": "2026-07-02",
+  "window_end": "",
+  "day_no": 152,
+  "bar_no": 102,
+  "close": 63500.0,
+  "change_pct": 10.63,
+  "volume": 608798,
+  "code": "448900",
+  "name": "한국피아이엠",
+  "market": "KOSDAQ",
+  "chart": "charts/448900_2026-11-30.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "보통",
+    "idx_pct": 6.21
+   },
+   "KOSDAQ": {
+    "v": "보통",
+    "idx_pct": 3.89
+   }
+  }
+ },
+ {
+  "signal_date": "2026-11-30",
+  "cross_date": "2026-11-13",
+  "window_end": "",
+  "day_no": 18,
+  "bar_no": 12,
+  "close": 17830.0,
+  "change_pct": 3.66,
+  "volume": 1447391,
+  "code": "439090",
+  "name": "마녀공장",
+  "market": "KOSDAQ",
+  "chart": "charts/439090_2026-11-30.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "약함",
+    "idx_pct": 6.21
+   },
+   "KOSDAQ": {
+    "v": "약함",
+    "idx_pct": 3.89
+   }
+  }
+ },
+ {
+  "signal_date": "2026-11-30",
+  "cross_date": "2026-06-23",
+  "window_end": "",
+  "day_no": 161,
+  "bar_no": 109,
+  "close": 83900.0,
+  "change_pct": 2.32,
+  "volume": 186488,
+  "code": "099320",
+  "name": "쎄트렉아이",
+  "market": "KOSDAQ",
+  "chart": "charts/099320_2026-11-30.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "보통",
+    "idx_pct": 6.21
+   },
+   "KOSDAQ": {
+    "v": "보통",
+    "idx_pct": 3.89
+   }
+  }
+ },
+ {
   "signal_date": "2026-11-27",
   "cross_date": "2026-06-26",
   "window_end": "",
@@ -137,7 +237,17 @@
   "name": "레인보우로보틱스",
   "market": "KOSDAQ",
   "chart": "charts/277810_2026-11-26.json",
-  "notified": true
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": 0.29
+   },
+   "KOSDAQ": {
+    "v": "보통",
+    "idx_pct": 0.78
+   }
+  }
  },
  {
   "signal_date": "2026-11-26",
@@ -152,7 +262,17 @@
   "name": "SK바이오팜",
   "market": "KOSPI",
   "chart": "charts/326030_2026-11-26.json",
-  "notified": true
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": 0.29
+   },
+   "KOSDAQ": {
+    "v": "보통",
+    "idx_pct": 0.78
+   }
+  }
  },
  {
   "signal_date": "2026-11-25",
@@ -167,7 +287,17 @@
   "name": "CJ제일제당",
   "market": "KOSPI",
   "chart": "charts/097950_2026-11-25.json",
-  "notified": true
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -6.16
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -2.29
+   }
+  }
  },
  {
   "signal_date": "2026-11-25",
@@ -182,7 +312,17 @@
   "name": "서울평가정보",
   "market": "KOSDAQ",
   "chart": "charts/036120_2026-11-25.json",
-  "notified": true
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -6.16
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -2.29
+   }
+  }
  },
  {
   "signal_date": "2026-11-24",
@@ -197,7 +337,17 @@
   "name": "휴림로봇",
   "market": "KOSDAQ",
   "chart": "charts/090710_2026-11-24.json",
-  "notified": true
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "보통",
+    "idx_pct": 6.32
+   },
+   "KOSDAQ": {
+    "v": "보통",
+    "idx_pct": 4.79
+   }
+  }
  },
  {
   "signal_date": "2026-11-24",
@@ -212,7 +362,17 @@
   "name": "한국화장품",
   "market": "KOSPI",
   "chart": "charts/123690_2026-11-24.json",
-  "notified": true
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "약함",
+    "idx_pct": 6.32
+   },
+   "KOSDAQ": {
+    "v": "약함",
+    "idx_pct": 4.79
+   }
+  }
  },
  {
   "signal_date": "2026-11-23",
