@@ -12,7 +12,17 @@
   "name": "LK삼양",
   "market": "KOSDAQ",
   "chart": "charts/225190_2026-12-02.json",
-  "notified": true
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "약함",
+    "idx_pct": 1.22
+   },
+   "KOSDAQ": {
+    "v": "약함",
+    "idx_pct": 0.07
+   }
+  }
  },
  {
   "signal_date": "2026-11-30",

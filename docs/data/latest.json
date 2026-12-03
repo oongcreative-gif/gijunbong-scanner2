@@ -1,21 +1,6 @@
 {
- "updated_at": "2026-12-02T17:48:32+09:00",
- "asof": "2026-12-02",
- "universe_size": 685,
- "signals": [
-  {
-   "signal_date": "2026-12-02",
-   "cross_date": "2026-06-22",
-   "window_end": "",
-   "day_no": 164,
-   "bar_no": 112,
-   "close": 5170.0,
-   "change_pct": 5.4,
-   "volume": 6757217,
-   "code": "225190",
-   "name": "LK삼양",
-   "market": "KOSDAQ",
-   "chart": "charts/225190_2026-12-02.json"
-  }
- ]
+ "updated_at": "2026-12-03T20:50:01+09:00",
+ "asof": "2026-12-03",
+ "universe_size": 0,
+ "signals": []
 }
