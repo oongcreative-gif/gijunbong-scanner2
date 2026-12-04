@@ -1,6 +1,49 @@
 {
- "updated_at": "2026-12-03T22:16:22+09:00",
- "asof": "2026-12-03",
- "universe_size": 0,
- "signals": []
+ "updated_at": "2026-12-05T03:12:25+09:00",
+ "asof": "2026-12-04",
+ "universe_size": 802,
+ "signals": [
+  {
+   "signal_date": "2026-12-04",
+   "cross_date": "2026-05-14",
+   "window_end": "",
+   "day_no": 205,
+   "bar_no": 139,
+   "close": 42500.0,
+   "change_pct": 29.97,
+   "volume": 3250149,
+   "code": "065350",
+   "name": "신성델타테크",
+   "market": "KOSDAQ",
+   "chart": "charts/065350_2026-12-04.json"
+  },
+  {
+   "signal_date": "2026-12-04",
+   "cross_date": "2026-06-11",
+   "window_end": "",
+   "day_no": 177,
+   "bar_no": 121,
+   "close": 3895.0,
+   "change_pct": 13.72,
+   "volume": 7999558,
+   "code": "041460",
+   "name": "한국전자인증",
+   "market": "KOSDAQ",
+   "chart": "charts/041460_2026-12-04.json"
+  },
+  {
+   "signal_date": "2026-12-04",
+   "cross_date": "2026-11-16",
+   "window_end": "",
+   "day_no": 19,
+   "bar_no": 15,
+   "close": 239500.0,
+   "change_pct": 2.79,
+   "volume": 1819810,
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "market": "KOSPI",
+   "chart": "charts/018260_2026-12-04.json"
+  }
+ ]
 }
