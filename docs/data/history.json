@@ -1,5 +1,280 @@
 [
  {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-05-21",
+  "window_end": "",
+  "day_no": 201,
+  "bar_no": 135,
+  "close": 7700.0,
+  "change_pct": 29.41,
+  "volume": 868731,
+  "code": "331740",
+  "name": "아우토크립트",
+  "market": "KOSDAQ",
+  "chart": "charts/331740_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "약함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "약함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-12-01",
+  "window_end": "",
+  "day_no": 7,
+  "bar_no": 5,
+  "close": 9590.0,
+  "change_pct": 17.67,
+  "volume": 5496997,
+  "code": "025770",
+  "name": "한국정보통신",
+  "market": "KOSDAQ",
+  "chart": "charts/025770_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-05-26",
+  "window_end": "",
+  "day_no": 196,
+  "bar_no": 133,
+  "close": 25900.0,
+  "change_pct": 16.14,
+  "volume": 1136491,
+  "code": "004990",
+  "name": "롯데지주",
+  "market": "KOSPI",
+  "chart": "charts/004990_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-06-24",
+  "window_end": "",
+  "day_no": 167,
+  "bar_no": 113,
+  "close": 28850.0,
+  "change_pct": 16.1,
+  "volume": 4995562,
+  "code": "052400",
+  "name": "코나아이",
+  "market": "KOSDAQ GLOBAL",
+  "chart": "charts/052400_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "약함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "약함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-06-02",
+  "window_end": "",
+  "day_no": 189,
+  "bar_no": 128,
+  "close": 11160.0,
+  "change_pct": 12.61,
+  "volume": 388645,
+  "code": "338840",
+  "name": "와이바이오로직스",
+  "market": "KOSDAQ",
+  "chart": "charts/338840_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-06-16",
+  "window_end": "",
+  "day_no": 175,
+  "bar_no": 119,
+  "close": 19630.0,
+  "change_pct": 12.43,
+  "volume": 177946,
+  "code": "286940",
+  "name": "롯데이노베이트",
+  "market": "KOSPI",
+  "chart": "charts/286940_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-06-22",
+  "window_end": "",
+  "day_no": 169,
+  "bar_no": 115,
+  "close": 141600.0,
+  "change_pct": 11.15,
+  "volume": 312557,
+  "code": "001040",
+  "name": "CJ",
+  "market": "KOSPI",
+  "chart": "charts/001040_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-11-30",
+  "window_end": "",
+  "day_no": 8,
+  "bar_no": 6,
+  "close": 983000.0,
+  "change_pct": 9.96,
+  "volume": 6627,
+  "code": "003240",
+  "name": "태광산업",
+  "market": "KOSPI",
+  "chart": "charts/003240_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-07-21",
+  "window_end": "",
+  "day_no": 140,
+  "bar_no": 95,
+  "close": 3910.0,
+  "change_pct": 9.22,
+  "volume": 360243,
+  "code": "027410",
+  "name": "BGF",
+  "market": "KOSPI",
+  "chart": "charts/027410_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-06-15",
+  "window_end": "",
+  "day_no": 176,
+  "bar_no": 120,
+  "close": 10580.0,
+  "change_pct": 9.18,
+  "volume": 669975,
+  "code": "078160",
+  "name": "메디포스트",
+  "market": "KOSDAQ",
+  "chart": "charts/078160_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-07",
+  "cross_date": "2026-05-27",
+  "window_end": "",
+  "day_no": 195,
+  "bar_no": 132,
+  "close": 74300.0,
+  "change_pct": 3.77,
+  "volume": 100484,
+  "code": "000120",
+  "name": "CJ대한통운",
+  "market": "KOSPI",
+  "chart": "charts/000120_2026-12-07.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -0.34
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -0.58
+   }
+  }
+ },
+ {
   "signal_date": "2026-12-04",
   "cross_date": "2026-05-14",
   "window_end": "",
