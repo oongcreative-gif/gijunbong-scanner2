@@ -1,5 +1,30 @@
 [
  {
+  "signal_date": "2026-12-11",
+  "cross_date": "2026-06-10",
+  "window_end": "",
+  "day_no": 185,
+  "bar_no": 127,
+  "close": 15110.0,
+  "change_pct": 9.49,
+  "volume": 4808789,
+  "code": "060250",
+  "name": "NHN KCP",
+  "market": "KOSDAQ",
+  "chart": "charts/060250_2026-12-11.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -5.36
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -3.53
+   }
+  }
+ },
+ {
   "signal_date": "2026-12-08",
   "cross_date": "2025-09-22",
   "window_end": "",
