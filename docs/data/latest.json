@@ -1,21 +1,49 @@
 {
- "updated_at": "2026-12-12T13:06:18+09:00",
- "asof": "2026-12-11",
+ "updated_at": "2026-12-15T17:31:32+09:00",
+ "asof": "2026-12-15",
  "universe_size": 741,
  "signals": [
   {
-   "signal_date": "2026-12-11",
-   "cross_date": "2026-06-10",
+   "signal_date": "2026-12-15",
+   "cross_date": "2026-11-24",
    "window_end": "",
-   "day_no": 185,
-   "bar_no": 127,
-   "close": 15110.0,
-   "change_pct": 9.49,
-   "volume": 4808789,
-   "code": "060250",
-   "name": "NHN KCP",
+   "day_no": 22,
+   "bar_no": 16,
+   "close": 10150.0,
+   "change_pct": 5.84,
+   "volume": 697317,
+   "code": "035600",
+   "name": "KG이니시스",
    "market": "KOSDAQ",
-   "chart": "charts/060250_2026-12-11.json"
+   "chart": "charts/035600_2026-12-15.json"
+  },
+  {
+   "signal_date": "2026-12-15",
+   "cross_date": "2026-03-06",
+   "window_end": "",
+   "day_no": 285,
+   "bar_no": 193,
+   "close": 16310.0,
+   "change_pct": 3.49,
+   "volume": 571369,
+   "code": "112040",
+   "name": "위메이드",
+   "market": "KOSDAQ",
+   "chart": "charts/112040_2026-12-15.json"
+  },
+  {
+   "signal_date": "2026-12-15",
+   "cross_date": "2026-07-23",
+   "window_end": "",
+   "day_no": 146,
+   "bar_no": 99,
+   "close": 8330.0,
+   "change_pct": 3.09,
+   "volume": 180715,
+   "code": "052020",
+   "name": "에스티큐브",
+   "market": "KOSDAQ",
+   "chart": "charts/052020_2026-12-15.json"
   }
  ]
 }
