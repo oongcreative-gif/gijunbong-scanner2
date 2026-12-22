@@ -1,5 +1,30 @@
 [
  {
+  "signal_date": "2026-12-22",
+  "cross_date": "2026-05-20",
+  "window_end": "",
+  "day_no": 217,
+  "bar_no": 147,
+  "close": 43950.0,
+  "change_pct": 0.92,
+  "volume": 99930,
+  "code": "029780",
+  "name": "삼성카드",
+  "market": "KOSPI",
+  "chart": "charts/029780_2026-12-22.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -2.21
+   },
+   "KOSDAQ": {
+    "v": "강함",
+    "idx_pct": -1.97
+   }
+  }
+ },
+ {
   "signal_date": "2026-12-21",
   "cross_date": "2026-03-03",
   "window_end": "",
