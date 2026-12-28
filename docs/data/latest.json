@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-25T02:39:17+09:00",
- "asof": "2026-12-24",
- "universe_size": 590,
+ "updated_at": "2026-12-28T17:17:14+09:00",
+ "asof": "2026-12-28",
+ "universe_size": 722,
  "signals": [
   {
-   "signal_date": "2026-12-24",
-   "cross_date": "2026-07-09",
+   "signal_date": "2026-12-28",
+   "cross_date": "2026-08-05",
    "window_end": "",
-   "day_no": 169,
-   "bar_no": 115,
-   "close": 24250.0,
-   "change_pct": 4.98,
-   "volume": 562564,
-   "code": "002020",
-   "name": "코오롱",
-   "market": "KOSPI",
-   "chart": "charts/002020_2026-12-24.json"
+   "day_no": 146,
+   "bar_no": 98,
+   "close": 3715.0,
+   "change_pct": 20.23,
+   "volume": 865090,
+   "code": "460470",
+   "name": "아이빔테크놀로지",
+   "market": "KOSDAQ",
+   "chart": "charts/460470_2026-12-28.json"
   },
   {
-   "signal_date": "2026-12-24",
-   "cross_date": "2026-07-28",
+   "signal_date": "2026-12-28",
+   "cross_date": "2026-07-06",
    "window_end": "",
-   "day_no": 150,
-   "bar_no": 103,
-   "close": 13000.0,
-   "change_pct": 1.56,
-   "volume": 389488,
-   "code": "005440",
-   "name": "현대지에프홀딩스",
-   "market": "KOSPI",
-   "chart": "charts/005440_2026-12-24.json"
+   "day_no": 176,
+   "bar_no": 119,
+   "close": 3895.0,
+   "change_pct": 2.5,
+   "volume": 358592,
+   "code": "099430",
+   "name": "바이오플러스",
+   "market": "KOSDAQ",
+   "chart": "charts/099430_2026-12-28.json"
   }
  ]
 }
