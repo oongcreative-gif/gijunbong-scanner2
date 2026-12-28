@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T17:17:14+09:00",
+ "updated_at": "2026-12-28T20:31:06+09:00",
  "asof": "2026-12-28",
- "universe_size": 722,
+ "universe_size": 737,
  "signals": [
   {
    "signal_date": "2026-12-28",
@@ -9,9 +9,9 @@
    "window_end": "",
    "day_no": 146,
    "bar_no": 98,
-   "close": 3715.0,
-   "change_pct": 20.23,
-   "volume": 865090,
+   "close": 3755.0,
+   "change_pct": 21.52,
+   "volume": 882254,
    "code": "460470",
    "name": "아이빔테크놀로지",
    "market": "KOSDAQ",
@@ -25,7 +25,7 @@
    "bar_no": 119,
    "close": 3895.0,
    "change_pct": 2.5,
-   "volume": 358592,
+   "volume": 361340,
    "code": "099430",
    "name": "바이오플러스",
    "market": "KOSDAQ",
