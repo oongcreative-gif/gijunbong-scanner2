@@ -1,35 +1,49 @@
 {
- "updated_at": "2026-12-29T06:26:54+09:00",
- "asof": "2026-12-28",
- "universe_size": 737,
+ "updated_at": "2026-12-29T17:25:30+09:00",
+ "asof": "2026-12-29",
+ "universe_size": 728,
  "signals": [
   {
-   "signal_date": "2026-12-28",
-   "cross_date": "2026-08-05",
+   "signal_date": "2026-12-29",
+   "cross_date": "2026-12-23",
    "window_end": "",
-   "day_no": 146,
-   "bar_no": 98,
-   "close": 3755.0,
-   "change_pct": 21.52,
-   "volume": 882254,
-   "code": "460470",
-   "name": "아이빔테크놀로지",
+   "day_no": 7,
+   "bar_no": 4,
+   "close": 81900.0,
+   "change_pct": 14.23,
+   "volume": 725506,
+   "code": "140410",
+   "name": "메지온",
    "market": "KOSDAQ",
-   "chart": "charts/460470_2026-12-28.json"
+   "chart": "charts/140410_2026-12-29.json"
   },
   {
-   "signal_date": "2026-12-28",
-   "cross_date": "2026-07-06",
+   "signal_date": "2026-12-29",
+   "cross_date": "2026-12-14",
    "window_end": "",
-   "day_no": 176,
-   "bar_no": 119,
-   "close": 3895.0,
-   "change_pct": 2.5,
-   "volume": 361340,
-   "code": "099430",
-   "name": "바이오플러스",
+   "day_no": 16,
+   "bar_no": 11,
+   "close": 9450.0,
+   "change_pct": 10.79,
+   "volume": 8282195,
+   "code": "064550",
+   "name": "바이오니아",
    "market": "KOSDAQ",
-   "chart": "charts/099430_2026-12-28.json"
+   "chart": "charts/064550_2026-12-29.json"
+  },
+  {
+   "signal_date": "2026-12-29",
+   "cross_date": "2026-07-16",
+   "window_end": "",
+   "day_no": 167,
+   "bar_no": 112,
+   "close": 77800.0,
+   "change_pct": 7.46,
+   "volume": 271323,
+   "code": "189300",
+   "name": "인텔리안테크",
+   "market": "KOSDAQ",
+   "chart": "charts/189300_2026-12-29.json"
   }
  ]
 }
