@@ -51,6 +51,31 @@
  },
  {
   "signal_date": "2026-12-30",
+  "cross_date": "2026-05-18",
+  "window_end": "",
+  "day_no": 227,
+  "bar_no": 154,
+  "close": 20600.0,
+  "change_pct": 10.04,
+  "volume": 626237,
+  "code": "475830",
+  "name": "오름테라퓨틱",
+  "market": "KOSDAQ",
+  "chart": "charts/475830_2026-12-30.json",
+  "notified": true,
+  "vs": {
+   "KOSPI": {
+    "v": "강함",
+    "idx_pct": -1.16
+   },
+   "KOSDAQ": {
+    "v": "보통",
+    "idx_pct": 2.27
+   }
+  }
+ },
+ {
+  "signal_date": "2026-12-30",
   "cross_date": "2026-11-20",
   "window_end": "",
   "day_no": 41,
